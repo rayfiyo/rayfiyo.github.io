@@ -13,7 +13,7 @@ title = "rayfiyo"
 
 [params.author]
   name = "rayfiyo<br>　"
-  headline = "Gopherくん が好きです！！！ʕ ◔ ϖ ◔ʔ"
+  headline = "Gopherくん が好きです！！！<br>ʕ ◔ ϖ ◔ʔ"
   image = "img/icon.jpeg"
 
   # icon = "" を使うことで assets/icons のアイコンを明示的に指定可能
@@ -27,7 +27,7 @@ title = "rayfiyo"
     { bluesky = "https://bsky.app/profile/did:plc:ronxumipfy4ct5y22tmqtkh7" },
     { mixi2 = { href = "https://mixi.social/@rayfiyo", text = "mixi2" } },
     { qiita = { href = "https://qiita.com/rayfiyo", text = "Qiita" } },
-    { hackermeshi = { href = "https://hackermeshi.com/profiles/1650", text = "ハッカー飯" } },
+    { hackermeshi = { href = "https://hackermeshi.com/u/rayfiyo", text = "ハッカー飯" } },
     { note = { href = "https://note.com/rayfiyo", text = "note" } },
   ]
 
